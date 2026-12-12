@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/deck.schema.json",
+  "id": "picture-card-pack-2",
+  "name": "Picture Card Pack 2",
+  "type": "expansion",
+  "black": [
+    { "id": "4749926s", "text": "_?! Good heavens!", "pick": 1, "draw": 0, "image": { "file": "4749926s.jpg", "alt": "A black and white photo of a wide-eyed man in a suit, clutching his head in shock." } },
+    { "id": "fw8knp7c", "text": "Bitch please. I invented _.", "pick": 1, "draw": 0, "image": { "file": "fw8knp7c.jpg", "alt": "A detail from an old painting of solemn, red-haired angels in jewelled headbands." } },
+    { "id": "80sjjrse", "text": "Every day I'm grateful for _.", "pick": 1, "draw": 0, "image": { "file": "80sjjrse.jpg", "alt": "A silhouetted woman with her arms outstretched on a beach at sunset." } },
+    { "id": "h6z9xns9", "text": "Father, forgive me for _.", "pick": 1, "draw": 0, "image": { "file": "h6z9xns9.jpg", "alt": "A bearded man with his eyes closed and his hands clasped in prayer." } },
+    { "id": "gmsq9qpg", "text": "Have you seen my son, Bogdan? He leave 30 years ago to look for _.", "pick": 1, "draw": 0, "image": { "file": "gmsq9qpg.jpg", "alt": "An elderly woman in a blue and white traditional dress and headscarf, leaning on a wooden ladder." } },
+    { "id": "dpydqj10", "text": "It's all good, dude! I've got noooo problem with _.", "pick": 1, "draw": 0, "image": { "file": "dpydqj10.jpg", "alt": "A grinning young man winking and making OK signs with both hands." } },
+    { "id": "tdsbaqqa", "text": "Mmmmm... honey... you smell like _.", "pick": 1, "draw": 0, "image": { "file": "tdsbaqqa.jpg", "alt": "An older couple embracing, cheek to cheek." } },
+    { "id": "tajyevj0", "text": "These guys are ready for _.", "pick": 1, "draw": 0, "image": { "file": "tajyevj0.jpg", "alt": "Three shirtless, muscular men in jeans standing in a field, one holding an axe." } },
+    { "id": "1x8t7fas", "text": "What does this look like to you?", "pick": 1, "draw": 0, "image": { "file": "1x8t7fas.jpg", "alt": "A symmetrical black inkblot." } },
+    { "id": "j7cwyqbw", "text": "What does this make you think about?", "pick": 1, "draw": 0, "image": { "file": "j7cwyqbw.jpg", "alt": "Hands cupping a woman's breasts in a plum-coloured bra." } },
+    { "id": "xm786en9", "text": "Why is this man crying?", "pick": 1, "draw": 0, "image": { "file": "xm786en9.jpg", "alt": "A bald older man staring at the camera, a single tear running down his cheek." } },
+    { "id": "54p56hb1", "text": "Why is this walrus so frustrated?", "pick": 1, "draw": 0, "image": { "file": "54p56hb1.jpg", "alt": "A grumpy-looking walrus in the water." } }
+  ],
+  "white": [
+    { "id": "4dnqw9j5", "image": { "file": "4dnqw9j5.jpg", "alt": "A nude woman reclining at the water's edge on a beach." } },
+    { "id": "0m8vqq3t", "image": { "file": "0m8vqq3t.jpg", "alt": "A grey dog squatting to poo on the grass, looking at the camera." } },
+    { "id": "s8cmrqqs", "text": "A dance man, big guy, great moves, always dancing - this guy.", "image": { "file": "s8cmrqqs.jpg", "alt": "A man in a grey tracksuit and headphones, dancing on one leg." } },
+    { "id": "zsnnh26q", "text": "A guy who's probably racist.", "image": { "file": "zsnnh26q.jpg", "alt": "A smiling older man in a black suit and a cowboy hat." } },
+    { "id": "7dvtxgqm", "text": "A perfectly regular duck with nothing wrong with it.", "image": { "file": "7dvtxgqm.jpg", "alt": "A white duck with a horse's head." } },
+    { "id": "njfq5d0a", "text": "A yam.", "image": { "file": "njfq5d0a.jpg", "alt": "A single purple-skinned yam on a white background." } },
+    { "id": "vcvfbdtm", "text": "Eating a man's brain for $10,000.", "image": { "file": "vcvfbdtm.jpg", "alt": "A smiling woman with curly hair and glasses, holding up a brain and giving a thumbs up." } },
+    { "id": "nf9dtabk", "text": "Horse yoga.", "image": { "file": "nf9dtabk.jpg", "alt": "A horse lying on its back in a park, legs in the air, next to a man doing a headstand." } },
+    { "id": "pt36wyar", "text": "Legs.", "image": { "file": "pt36wyar.jpg", "alt": "A pair of bare legs, from the hips down." } },
+    { "id": "24ztpfqg", "text": "ME, YOUR SON!", "image": { "file": "24ztpfqg.jpg", "alt": "A lumpy, multicoloured creature with googly eyes, false teeth and tiny cartoon arms." } },
+    { "id": "eppyrgbj", "text": "My stinky pussy!", "image": { "file": "eppyrgbj.jpg", "alt": "A grinning woman in glasses and a sweatshirt, pointing at herself with both thumbs." } },
+    { "id": "bwey1kj3", "text": "Regret.", "image": { "file": "bwey1kj3.jpg", "alt": "A grey-haired man squinting, lips pursed, against a blue sky." } },
+    { "id": "mgkrspp3", "text": "Soulgasming.", "image": { "file": "mgkrspp3.jpg", "alt": "A glowing, meditating figure with a flaming heart, against a starry cosmic background." } },
+    { "id": "3ycjagpx", "text": "Taking shrooms with this guy.", "image": { "file": "3ycjagpx.jpg", "alt": "A grinning bearded man taking a selfie by a tent, giving a thumbs up." } },
+    { "id": "fq9r065x", "text": "The cactus of Ultimate Sexual Pleasure.", "image": { "file": "fq9r065x.jpg", "alt": "A woman with long hair glaring and holding out a potted cactus." } },
+    { "id": "m5q9ecvy", "text": "The secrets we all hide in our big pants.", "image": { "file": "m5q9ecvy.jpg", "alt": "A slim man holding out an enormous pair of jeans." } },
+    { "id": "1cy4q338", "text": "Tubes.", "image": { "file": "1cy4q338.jpg", "alt": "A shirtless, muscular man kneeling on a bed with his back to the camera, gripping pipes on the wall." } },
+    { "id": "k9dvkch0", "text": "Your red-hot pecker.", "image": { "file": "k9dvkch0.jpg", "alt": "An older woman with white hair and folded arms, winking and sticking her tongue out." } }
+  ]
+}

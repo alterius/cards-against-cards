@@ -1,0 +1,169 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Deck",
+  "description": "A deck of black and white cards. The file is named after the deck's id: decks/<id>.json.",
+  "type": "object",
+  "required": ["id", "name", "type", "black", "white"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "id": {
+      "description": "The deck's permanent id. Lowercase words joined by hyphens. Never change it once published; rename the deck with 'name' instead.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "patternErrorMessage": "Use lowercase letters and numbers, with words joined by hyphens, like 'red-box'."
+    },
+    "name": {
+      "description": "The name players see.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64
+    },
+    "type": {
+      "description": "A base deck can be played on its own. An expansion is added to a base deck.",
+      "enum": ["base", "expansion"]
+    },
+    "black": {
+      "description": "Question cards. Each round the czar reads one out.",
+      "type": "array",
+      "items": { "$ref": "#/$defs/blackCard" }
+    },
+    "white": {
+      "description": "Answer cards. Players play these to fill the blanks.",
+      "type": "array",
+      "items": { "$ref": "#/$defs/whiteCard" }
+    }
+  },
+  "if": {
+    "properties": { "type": { "const": "base" } }
+  },
+  "then": {
+    "properties": {
+      "black": { "type": "array", "minItems": 1 },
+      "white": { "type": "array", "minItems": 1 }
+    }
+  },
+  "$defs": {
+    "cardId": {
+      "description": "The card's permanent id: 8 characters from 0-9 and a-z, without i, l, o or u. Never change or reuse it. Leave it out of a new card and the checks will suggest one.",
+      "type": "string",
+      "pattern": "^[0-9a-hjkmnp-tv-z]{8}$",
+      "patternErrorMessage": "A card id is 8 characters from 0-9 and a-z, without i, l, o or u."
+    },
+    "text": {
+      "description": "Plain text, as printed on the card.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^(?!.* {2})\\S(?:.*\\S)?$",
+      "patternErrorMessage": "Keep the text on one line, without spaces at the start or end or two spaces in a row."
+    },
+    "image": {
+      "description": "A picture on the card, stored next to the deck file, at decks/<deck id>/<file>.",
+      "type": "object",
+      "required": ["file", "alt"],
+      "additionalProperties": false,
+      "properties": {
+        "file": {
+          "description": "The image's file name in decks/<deck id>/.",
+          "type": "string",
+          "pattern": "^[0-9a-z]+(-[0-9a-z]+)*\\.(jpg|png|webp)$",
+          "patternErrorMessage": "Use a lowercase file name ending .jpg, .png or .webp."
+        },
+        "alt": {
+          "description": "Describes the picture for players who can't see it.",
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
+      }
+    },
+    "retired": {
+      "description": "Retired cards are never dealt again, but stay so old games can still show them. Retire a card instead of deleting it.",
+      "const": true
+    },
+    "blackCard": {
+      "type": "object",
+      "required": ["id", "pick", "draw"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/cardId" },
+        "text": {
+          "$ref": "#/$defs/text",
+          "description": "Plain text, as printed on the card. Write each blank as a single _."
+        },
+        "image": { "$ref": "#/$defs/image" },
+        "pick": {
+          "description": "How many white cards each player plays, as printed on the card. It matches the number of blanks. A question with no blanks is pick 1, unless the card says otherwise.",
+          "enum": [1, 2, 3]
+        },
+        "draw": {
+          "description": "How many extra white cards each player is dealt before playing, as printed on the card: DRAW 2, PICK 3 is draw 2. Most cards are draw 0.",
+          "enum": [0, 1, 2]
+        },
+        "retired": { "$ref": "#/$defs/retired" }
+      },
+      "anyOf": [
+        { "required": ["text"] },
+        { "required": ["image"] }
+      ],
+      "allOf": [
+        {
+          "if": { "properties": { "pick": { "const": 1 } } },
+          "then": {
+            "properties": {
+              "text": {
+                "type": "string",
+                "pattern": "^[^_]*_?[^_]*$",
+                "patternErrorMessage": "A pick 1 card has one blank (_), or none if it's a question."
+              }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "pick": { "const": 2 } } },
+          "then": {
+            "required": ["text"],
+            "properties": {
+              "text": {
+                "type": "string",
+                "pattern": "^(?:[^_]*|[^_]*_[^_]*_[^_]*)$",
+                "patternErrorMessage": "A pick 2 card has exactly two blanks (_), or none if it's a question."
+              }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "pick": { "const": 3 } } },
+          "then": {
+            "required": ["text"],
+            "properties": {
+              "text": {
+                "type": "string",
+                "pattern": "^(?:[^_]*|[^_]*_[^_]*_[^_]*_[^_]*)$",
+                "patternErrorMessage": "A pick 3 card has exactly three blanks (_), or none if it's a question."
+              }
+            }
+          }
+        }
+      ]
+    },
+    "whiteCard": {
+      "type": "object",
+      "required": ["id"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/cardId" },
+        "text": { "$ref": "#/$defs/text" },
+        "image": { "$ref": "#/$defs/image" },
+        "retired": { "$ref": "#/$defs/retired" }
+      },
+      "anyOf": [
+        { "required": ["text"] },
+        { "required": ["image"] }
+      ]
+    }
+  }
+}

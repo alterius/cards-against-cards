@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/deck.schema.json",
+  "id": "picture-card-pack-1",
+  "name": "Picture Card Pack 1",
+  "type": "expansion",
+  "black": [
+    { "id": "jsbkhntz", "text": "Am I... _?", "pick": 1, "draw": 0, "image": { "file": "jsbkhntz.jpg", "alt": "A woman lying in bed, staring upwards with a troubled look." } },
+    { "id": "j6x3b992", "text": "Enough. I tire of _.", "pick": 1, "draw": 0, "image": { "file": "j6x3b992.jpg", "alt": "A painting of an Ottoman sultan in a tall white turban and fur-trimmed green robe, seated on a throne." } },
+    { "id": "gvb4zqxc", "text": "Great job, Casey! Everybody loved _.", "pick": 1, "draw": 0, "image": { "file": "gvb4zqxc.jpg", "alt": "A group of smiling office workers, all giving a thumbs up." } },
+    { "id": "rprd9zx9", "text": "One day, this little girl will be _.", "pick": 1, "draw": 0, "image": { "file": "rprd9zx9.jpg", "alt": "A girl in goggles and cardboard wings, one arm raised as if about to fly." } },
+    { "id": "20yvzph5", "text": "Take it from me, toots. I do not recommend _.", "pick": 1, "draw": 0, "image": { "file": "20yvzph5.jpg", "alt": "An older woman in a sun hat, sunglasses and bikini top, giving a thumbs down." } },
+    { "id": "sz30yfph", "text": "The ULTIMATE experience: _ in VR.", "pick": 1, "draw": 0, "image": { "file": "sz30yfph.jpg", "alt": "A grinning man in a virtual reality headset, reaching out into bright lights." } },
+    { "id": "vhzhkw64", "text": "Tonight is the night. The night of _.", "pick": 1, "draw": 0, "image": { "file": "vhzhkw64.jpg", "alt": "A shirtless man in a blue face mask and round dark glasses, against a black background." } },
+    { "id": "q1fp043g", "text": "Uuuooooohhhhh, did you just say \"_?!\"", "pick": 1, "draw": 0, "image": { "file": "q1fp043g.jpg", "alt": "A man in a suit on the phone, his mouth wide open in shock." } },
+    { "id": "zeqk5bkm", "text": "What are they laughing at?", "pick": 1, "draw": 0, "image": { "file": "zeqk5bkm.jpg", "alt": "Three young women hugging and laughing." } },
+    { "id": "9c715w2e", "text": "What are they singing about?", "pick": 1, "draw": 0, "image": { "file": "9c715w2e.jpg", "alt": "A man and a woman in a kitchen, singing into a ladle and a whisk." } },
+    { "id": "56dxq61r", "text": "What is he thinking about?", "pick": 1, "draw": 0, "image": { "file": "56dxq61r.jpg", "alt": "A bearded holy man in orange robes, sitting cross-legged on a mountain top." } },
+    { "id": "ef69eynk", "text": "You're a tiger! You're crawling through the jungle. Now you're _! Beautiful.", "pick": 1, "draw": 0, "image": { "file": "ef69eynk.jpg", "alt": "A smiling, curly-haired man in a brown suit taking a photo." } }
+  ],
+  "white": [
+    { "id": "m02gap8n", "image": { "file": "m02gap8n.jpg", "alt": "A hairless, muscular chimpanzee crouching on the grass." } },
+    { "id": "bbgwjvb1", "image": { "file": "bbgwjvb1.jpg", "alt": "A statue of a red-haired clown mascot in a yellow and red costume." } },
+    { "id": "7y0mefgq", "text": "A compass that always points towards Robert De Niro's penis.", "image": { "file": "7y0mefgq.jpg", "alt": "Two hands cupping a compass." } },
+    { "id": "v8gxtp7e", "text": "AIR GUITARRRRR, WAHHHH!", "image": { "file": "v8gxtp7e.jpg", "alt": "An older woman in a blue patterned top, laughing and playing air guitar." } },
+    { "id": "y0zcbgfd", "text": "Amazon Prime.", "image": { "file": "y0zcbgfd.jpg", "alt": "A pink rubber hand plucking the head of a shiny alien figure, against a yellow background." } },
+    { "id": "f8hxspb5", "text": "Getting fingered behind this dumpster.", "image": { "file": "f8hxspb5.jpg", "alt": "An overflowing green dumpster full of rubbish bags." } },
+    { "id": "yshek684", "text": "Having just masturbated.", "image": { "file": "yshek684.jpg", "alt": "A woman with curly dark hair, eyes closed, smiling dreamily with her chin on her hand." } },
+    { "id": "vc7bbrz1", "text": "Heaven.", "image": { "file": "vc7bbrz1.jpg", "alt": "A smiling man in a swimming pool, surrounded by bare feet." } },
+    { "id": "ry0dpqvj", "text": "Jerry the Jizzer and his stinky pogo stick.", "image": { "file": "ry0dpqvj.jpg", "alt": "A man in a red vest shouting as he bounces high on a pogo stick." } },
+    { "id": "0scaqy4k", "text": "Joining the hot beauftiful ladies of talent agency Levchenko Talent LCC.", "image": { "file": "0scaqy4k.jpg", "alt": "Three women in bikinis posing with a long-haired man." } },
+    { "id": "mzm4g45k", "text": "Kneevis.", "image": { "file": "mzm4g45k.jpg", "alt": "A knee with a scrunched-up face on it, gripped by two hands." } },
+    { "id": "szbkcsj7", "text": "Old Joe givin' those plums a nice squeeze.", "image": { "file": "szbkcsj7.jpg", "alt": "An older man in a suit speaking into a microphone and gesturing." } },
+    { "id": "2nqybxzg", "text": "Posting my opinions on Facebook.", "image": { "file": "2nqybxzg.jpg", "alt": "A doctor in scrubs and a head mirror, rolling his eyes and slumped at his desk." } },
+    { "id": "bbavmnz1", "text": "Sending urgent funds to the Crown Prince of Nigeria.", "image": { "file": "bbavmnz1.jpg", "alt": "A smiling elderly woman typing on a laptop." } },
+    { "id": "49myf7jm", "text": "Ted Cruz.", "image": { "file": "49myf7jm.jpg", "alt": "A big hairy spider with a long, rat-like tail on a tiled floor by a door." } },
+    { "id": "z35jdycw", "text": "This cowboy.", "image": { "file": "z35jdycw.jpg", "alt": "A shirtless, muscular man in a cowboy hat and jeans." } },
+    { "id": "h15j1rmb", "text": "Using parametric statistics when the data are clearly not from a normal distribution.", "image": { "file": "h15j1rmb.jpg", "alt": "A man with a huge, stretched, grinning mouth, his hand over his eyes." } },
+    { "id": "m4f9yys4", "text": "YOUR DOOOOOOOM.", "image": { "file": "m4f9yys4.jpg", "alt": "A close-up of an owl's face with huge yellow eyes." } }
+  ]
+}
